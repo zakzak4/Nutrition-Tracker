@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main | Nutrition Tracker</title>
+  <link rel="icon" href="images/tab_icon.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/nice_button.css">
+  <link rel="stylesheet" href="css/input.css">
+  <link rel="stylesheet" href="css/foodtime.css">
+  <link rel="stylesheet" href="css/icard.css">
+  <link rel="stylesheet" href="css/indexbg.css">
+</head>
+<body>
+  <!-- Card Wrapper -->
+  <div class="bgcontainer">
+  <div class="card">
+    <div class="card__content">
+
+      <!-- Header Section -->
+      <header class="header">
+        <h1>Welcome to Nutrition Tracker</h1>
+        <nav class="navbar">
+          <p>
+            You can track your food intake and check 
+            how many calories have been consumed
+          </p>
+        </nav>
+      </header>
+
+      <!-- Tracker Section -->
+      <section id="tracker" class="section">
+        <br>
+        <h2>Tracker</h2>
+        <form class="tracker-form" onsubmit="saveData(event)">
+          <div class="container">
+            <input required type="text" name="food-item" placeholder="e.g., Yogurt, Steak, Eggs" class="input">
+            <label class="label">Food Consumed</label>
+          </div><br>
+          <div class="container">
+            <input required type="number" name="calories" id="calories" placeholder="e.g., 65" class="input">
+            <label for="calories" class="label">Calories</label>
+          </div>
+
+          <!-- Custom Dropdown -->
+          <br><label for="meal-time">Meal Eaten As:</label>
+          <div class="select">
+            <div class="selected" data-default="Snack" data-one="Breakfast" data-two="Lunch" data-three="Dinner" data-four="Snack">
+              <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 512 512" class="arrow">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+              </svg>
+            </div>
+            <div class="options">
+              <div title="breakfast">
+                <input id="breakfast" name="meal-time" type="radio" />
+                <label class="option" for="breakfast" data-txt="Breakfast"></label>
+              </div>
+              <div title="lunch">
+                <input id="lunch" name="meal-time" type="radio" />
+                <label class="option" for="lunch" data-txt="Lunch"></label>
+              </div>
+              <div title="dinner">
+                <input id="dinner" name="meal-time" type="radio" />
+                <label class="option" for="dinner" data-txt="Dinner"></label>
+              </div>
+              <div title="snack">
+                <input id="snack" name="meal-time" type="radio" checked />
+                <label class="option" for="snack" data-txt="Snack"></label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="button">
+            <span class="button_top">Submit</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Progress Section -->
+      <section id="progress" class="section">
+        <h2>Your Progress</h2>
+        <p>View your current progress to keep track of your calories</p>
+        <a href="progress.html">
+          <button>
+            <span class="button_top"> Progress </span>
+          </button>
+        </a>
+
+      <!-- Log Out -->
+      <br>
+      <br><p style="color: #7e7e7e;">Change User?</p>
+      <a href="log_in.html">
+          <button>
+            <span class="button_top"> Log Out </span>
+          </button>
+      </a>
+      </section>
+
+      <!-- Temporary Notification -->
+      <div id="notification" class="notification">
+        <p>Food added to progress tab!</p>
+      </div>
+
+      <!-- JS Section -->
+      <script type="text/javascript" src="js/index.js"></script>
+
+      <!-- Footer Section -->
+      <footer class="footer">
+        <p>&copy; 2024 Nutrition Tracker by Isaak</p>
+      </footer>
+    </div>
+  </div>
+  </div>
+</body>
+</html>

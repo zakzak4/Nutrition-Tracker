@@ -1,0 +1,2 @@
+Extract zip file THEN open.
+Main file is index.html and progress.html. But its better to first open log_in.html or signup.html, makes it more realistic as this would be the first thing to pop up if it was an actual website.

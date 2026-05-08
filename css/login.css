@@ -1,0 +1,55 @@
+/* Centering and styling the form within the card */
+.login-form {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    gap: 15px; /* Space between each form element */
+    margin-top: 20px;
+    width: 100%;
+    max-width: 300px; /* Limit width of the form */
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Form group styling for spacing */
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  /* Input fields styling */
+  .login-form input[type="text"],
+  .login-form input[type="password"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Login button styling */
+  .login-button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #5B42F3, #00DDEB);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .login-button:hover {
+    background: linear-gradient(90deg, #4B35C3, #00C4D2);
+  }
+  
+  /* Center and style labels */
+  .login-form label {
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+  }
+  
